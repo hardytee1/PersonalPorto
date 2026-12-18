@@ -35,6 +35,7 @@ nav a:hover, .footer a:hover { color: var(--accent); }
 h1 { font-size: clamp(5rem, 10vw, 9.2rem); line-height: .82; letter-spacing: -.06em; font-weight: 730; }
 .role { margin-top: 26px; font-size: clamp(1.1rem, 2.2vw, 1.45rem); font-weight: 620; letter-spacing: -.035em; }
 .intro { margin-block: 12px 23px; max-width: 34ch; color: var(--muted); }
+.hero-actions { display: flex; flex-wrap: wrap; gap: 10px; }
 .button { min-height: 46px; padding: 10px 17px; display: inline-flex; gap: 17px; align-items: center; justify-content: space-between; border: 1px solid currentColor; border-radius: 999px; font-size: .9rem; font-weight: 650; transition: background-color .2s, color .2s; }
 .primary { background: var(--accent); color: var(--ink); border-color: var(--accent); }
 .primary:hover { background: var(--ink); color: var(--accent); }
